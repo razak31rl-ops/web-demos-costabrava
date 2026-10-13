@@ -32,7 +32,7 @@
 "sameAs":["https://www.instagram.com/princess.empuriabrava/","https://www.facebook.com/alexandra.virte/"],
 "openingHoursSpecification":[
 {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"13:30"},
-{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"14:30","closes":"19:30"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:30","closes":"19:30"},
 {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:30","closes":"13:30"}]}
 </script>
 <style>
@@ -498,9 +498,9 @@
 
   // ---------- Horario y "abierto ahora" (hora de España) ----------
   const HORARIO = { // 0 = domingo
-    1:[['09:30','13:30'],['14:30','19:30']], 2:[['09:30','13:30'],['14:30','19:30']],
-    3:[['09:30','13:30'],['14:30','19:30']], 4:[['09:30','13:30'],['14:30','19:30']],
-    5:[['09:30','13:30'],['14:30','19:30']], 6:[['09:30','13:30']], 0:[]
+    1:[['09:30','13:30'],['15:30','19:30']], 2:[['09:30','13:30'],['15:30','19:30']],
+    3:[['09:30','13:30'],['15:30','19:30']], 4:[['09:30','13:30'],['15:30','19:30']],
+    5:[['09:30','13:30'],['15:30','19:30']], 6:[['09:30','13:30']], 0:[]
   };
   const DIAS = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
   const parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
